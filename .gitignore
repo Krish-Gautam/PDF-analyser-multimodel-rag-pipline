@@ -1,0 +1,13 @@
+venv/
+.env
+__pycache__/
+*.pyc
+node_modules/
+.chromadb/
+chroma/
+faiss_index/
+*.sqlite3
+.DS_Store
+
+.cache/
+models/
