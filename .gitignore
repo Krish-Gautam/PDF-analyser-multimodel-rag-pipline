@@ -11,3 +11,7 @@ faiss_index/
 
 .cache/
 models/
+
+# local notes
+CLAUDE.md
+.claude/
